@@ -133,7 +133,7 @@ irm "https://raw.githubusercontent.com/coff33ninja/System_Optimizer/main/run_opt
 ## 📊 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🌱 Created branch [feat/office-app-selection](https://github.com/coff33ninja/MassDesk/tree/feat/office-app-selection) in [coff33ninja/MassDesk](https://github.com/coff33ninja/MassDesk)
+1. 🚀 Pushed to [coff33ninja/MassDesk](https://github.com/coff33ninja/MassDesk)
 
 <!--END_SECTION:activity-->
 
