@@ -133,7 +133,8 @@ irm "https://raw.githubusercontent.com/coff33ninja/System_Optimizer/main/run_opt
 ## 📊 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Pushed to [coff33ninja/MassDesk](https://github.com/coff33ninja/MassDesk)
+1. 🚀 Pushed to [coff33ninja/distro-hunter](https://github.com/coff33ninja/distro-hunter)
+2. 🚀 Pushed to [coff33ninja/MassDesk](https://github.com/coff33ninja/MassDesk)
 
 <!--END_SECTION:activity-->
 
