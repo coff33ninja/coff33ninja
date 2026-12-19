@@ -139,8 +139,6 @@ irm "https://raw.githubusercontent.com/coff33ninja/System_Optimizer/main/run_opt
 4. 🚀 Pushed to [coff33ninja/TRMM_MCP](https://github.com/coff33ninja/TRMM_MCP)
 5. 🚀 Pushed to [coff33ninja/JOBCARD](https://github.com/coff33ninja/JOBCARD)
 6. 🚀 Pushed to [coff33ninja/TRMM_MCP](https://github.com/coff33ninja/TRMM_MCP)
-7. 🚀 Pushed to [coff33ninja/distro-hunter](https://github.com/coff33ninja/distro-hunter)
-8. 🚀 Pushed to [coff33ninja/MassDesk](https://github.com/coff33ninja/MassDesk)
 
 <!--END_SECTION:activity-->
 
