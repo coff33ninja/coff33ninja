@@ -44,10 +44,10 @@
 <!--START_SECTION:recent_projects-->
 <div align="center">
 
-[![TRMM_MCP](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-TRMM_MCP.svg)](https://github.com/coff33ninja/TRMM_MCP)
-[![JOBCARD](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-JOBCARD.svg)](https://github.com/coff33ninja/JOBCARD)
 [![go-mcp-computer-use](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-go-mcp-computer-use.svg)](https://github.com/coff33ninja/go-mcp-computer-use)
 [![ai-memory](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-ai-memory.svg)](https://github.com/coff33ninja/ai-memory)
+[![TRMM_MCP](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-TRMM_MCP.svg)](https://github.com/coff33ninja/TRMM_MCP)
+[![JOBCARD](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-JOBCARD.svg)](https://github.com/coff33ninja/JOBCARD)
 [![distro-hunter](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-distro-hunter.svg)](https://github.com/coff33ninja/distro-hunter)
 [![My_Cam](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-My_Cam.svg)](https://github.com/coff33ninja/My_Cam)
 [![invoice-ninja-portable](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-invoice-ninja-portable.svg)](https://github.com/coff33ninja/invoice-ninja-portable)
