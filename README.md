@@ -44,8 +44,8 @@
 <!--START_SECTION:recent_projects-->
 <div align="center">
 
-[![JOBCARD](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-JOBCARD.svg)](https://github.com/coff33ninja/JOBCARD)
 [![TRMM_MCP](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-TRMM_MCP.svg)](https://github.com/coff33ninja/TRMM_MCP)
+[![JOBCARD](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-JOBCARD.svg)](https://github.com/coff33ninja/JOBCARD)
 [![go-mcp-computer-use](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-go-mcp-computer-use.svg)](https://github.com/coff33ninja/go-mcp-computer-use)
 [![ai-memory](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-ai-memory.svg)](https://github.com/coff33ninja/ai-memory)
 [![distro-hunter](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-distro-hunter.svg)](https://github.com/coff33ninja/distro-hunter)
@@ -134,10 +134,6 @@ irm "https://raw.githubusercontent.com/coff33ninja/System_Optimizer/main/run_opt
 
 <!--START_SECTION:activity-->
 1. 🚀 Pushed to [coff33ninja/JOBCARD](https://github.com/coff33ninja/JOBCARD)
-2. 🚀 Pushed to [coff33ninja/TRMM_MCP](https://github.com/coff33ninja/TRMM_MCP)
-3. 🚀 Pushed to [coff33ninja/JOBCARD](https://github.com/coff33ninja/JOBCARD)
-4. 🚀 Pushed to [coff33ninja/TRMM_MCP](https://github.com/coff33ninja/TRMM_MCP)
-5. 🚀 Pushed to [coff33ninja/JOBCARD](https://github.com/coff33ninja/JOBCARD)
 
 <!--END_SECTION:activity-->
 
