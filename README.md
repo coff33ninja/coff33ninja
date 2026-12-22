@@ -133,7 +133,8 @@ irm "https://raw.githubusercontent.com/coff33ninja/System_Optimizer/main/run_opt
 ## 📊 Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Pushed to [coff33ninja/JOBCARD](https://github.com/coff33ninja/JOBCARD)
+1. 🚀 Pushed to [coff33ninja/TRMM_MCP](https://github.com/coff33ninja/TRMM_MCP)
+2. 🚀 Pushed to [coff33ninja/JOBCARD](https://github.com/coff33ninja/JOBCARD)
 
 <!--END_SECTION:activity-->
 
