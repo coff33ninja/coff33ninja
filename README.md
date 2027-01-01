@@ -44,6 +44,7 @@
 <!--START_SECTION:recent_projects-->
 <div align="center">
 
+[![kusanagi](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-kusanagi.svg)](https://github.com/coff33ninja/kusanagi)
 [![go-mcp-computer-use](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-go-mcp-computer-use.svg)](https://github.com/coff33ninja/go-mcp-computer-use)
 [![ai-memory](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-ai-memory.svg)](https://github.com/coff33ninja/ai-memory)
 [![TRMM_MCP](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-TRMM_MCP.svg)](https://github.com/coff33ninja/TRMM_MCP)
@@ -53,7 +54,6 @@
 [![invoice-ninja-portable](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-invoice-ninja-portable.svg)](https://github.com/coff33ninja/invoice-ninja-portable)
 [![blender-mcp](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-blender-mcp.svg)](https://github.com/coff33ninja/blender-mcp)
 [![agent-switcher](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-agent-switcher.svg)](https://github.com/coff33ninja/agent-switcher)
-[![ai-skills](https://raw.githubusercontent.com/coff33ninja/coff33ninja/output/pin-ai-skills.svg)](https://github.com/coff33ninja/ai-skills)
 
 </div>
 <!--END_SECTION:recent_projects-->
